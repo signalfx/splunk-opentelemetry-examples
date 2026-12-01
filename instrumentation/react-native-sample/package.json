@@ -53,7 +53,7 @@
     "brace-expansion": "^5.0.12",
     "glob": "^14.0.6",
     "minimatch": "^11.0.8",
-    "node-forge": "^1.4.3",
+    "node-forge": "^1.4.4",
     "shell-quote": "1.12.0",
     "@expo/config": {
       "deepmerge": "4.1.2"
