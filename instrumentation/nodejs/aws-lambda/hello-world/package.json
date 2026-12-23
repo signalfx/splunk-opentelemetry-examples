@@ -10,7 +10,7 @@
     "follow-redirects": "^1.16.2"
   },
   "dependencies": {
-    "axios": ">=1.20.0",
+    "axios": ">=1.21.0",
     "pino": ">=9.5.0"
   },
   "scripts": {
